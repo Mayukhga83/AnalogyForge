@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use AnalogyForge, please cite the software and the underlying complex-analogy research."
+title: "AnalogyForge: Relational Hypothesis Generation and Analogy Validation Workbench"
+type: software
+authors:
+  - family-names: Das
+    given-names: Mayukh
+license: MIT
+version: 1.0.0
+date-released: 2026-06-13
+references:
+  - type: article
+    title: "From Prototypical to Relational: How LLMs Navigate Complex Analogies"
+    authors:
+      - family-names: Das
+        given-names: Mayukh
+      - family-names: Balke
+        given-names: Wolf-Tilo
+
+    url: "https://aclanthology.org/2025.inlg-main.28/"

@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.streamlit/secrets.toml
+.DS_Store
+.vscode/
+data/evaluation_runs/*.json
+!data/evaluation_runs/.gitkeep
